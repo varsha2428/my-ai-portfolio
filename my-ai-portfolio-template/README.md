@@ -2,7 +2,7 @@
 
 **Name:** Varshini V A
 **Course:** Generative AI Module
-**Batch / Year:** 2028-CP-A-PY-TI08
+**Batch / Year:** 2028-CP-A-PY-TI08 / THIRD YEAR
 
 ## About me
 I am Varshini, a B.Tech Information Technology student passionate about Artificial Intelligence, Python, and Data Analytics. I enjoy developing innovative projects, exploring new technologies, and solving real-world problems. I continuously strive to improve my technical skills through hands-on projects and practical learning.
