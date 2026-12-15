@@ -1,15 +1,25 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Varshini V A
 **Course:** Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** 2028-CP-A-PY-TI08
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am Varshini, a B.Tech Information Technology student passionate about Artificial Intelligence, Python, and Data Analytics. I enjoy developing innovative projects, exploring new technologies, and solving real-world problems. I continuously strive to improve my technical skills through hands-on projects and practical learning.
 
 ## Skills I learned
-- 
-- 
+Skills Learned – Customer Segment Persona Builder
+
+- Python Programming
+- Data Analysis using Pandas
+- RFM Analysis and Customer Segmentation
+- Streamlit Dashboard Development
+- Data Visualization
+- JSON Data Handling
+- GitHub Version Control
+- Streamlit Cloud Deployment
+- Software Testing and Debugging
+- Marketing Campaign and Customer Retention Strategy
 
 ## My work
 | Day | Folder | What is inside |
