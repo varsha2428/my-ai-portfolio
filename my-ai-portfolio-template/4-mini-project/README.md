@@ -1,2 +1,4 @@
 # 4-mini-project
-Add your files here. Delete this note when you add your first file.
+# NAME : Varshini V A
+# DEPARTMENT : IT
+# PROJECR LINK : https://customer-segment-persona-builder-dxxrzw964yffavqmwvxedz.streamlit.app/
