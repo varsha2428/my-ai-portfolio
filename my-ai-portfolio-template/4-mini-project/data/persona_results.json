@@ -1,0 +1,54 @@
+[
+    {
+        "description": "Customers who may be losing interest.",
+        "marketing_strategy": "Send personalized offers and re-engagement campaigns.",
+        "campaign_offers": [
+            "Special 50% comeback discount",
+            "Limited-time free delivery"
+        ],
+        "promotional_sms": "We miss you! Come back today and enjoy 50% off your next order.",
+        "segment": "At Risk",
+        "persona_name": "At Risk",
+        "customer_count": 52,
+        "total_revenue": 1619594.0
+    },
+    {
+        "description": "High-value customers who purchase frequently.",
+        "marketing_strategy": "Reward loyalty and offer premium products.",
+        "campaign_offers": [
+            "Exclusive 20% loyalty discount",
+            "Early access to new products"
+        ],
+        "promotional_sms": "Thank you for being a valued customer! Enjoy 20% off your next order.",
+        "segment": "Champions",
+        "persona_name": "Champions",
+        "customer_count": 13,
+        "total_revenue": 521902.0
+    },
+    {
+        "description": "Inactive customers who have stopped purchasing.",
+        "marketing_strategy": "Use win-back campaigns and special discounts.",
+        "campaign_offers": [
+            "Welcome-back 20% discount",
+            "Special return customer offer"
+        ],
+        "promotional_sms": "It's been a while! Return today and enjoy a special 20% discount.",
+        "segment": "Lost",
+        "persona_name": "Lost",
+        "customer_count": 79,
+        "total_revenue": 1734121.0
+    },
+    {
+        "description": "Regular customers with consistent purchasing habits.",
+        "marketing_strategy": "Provide loyalty rewards and exclusive offers.",
+        "campaign_offers": [
+            "Get 10% off your next purchase",
+            "Free delivery on your next order"
+        ],
+        "promotional_sms": "We appreciate your loyalty! Enjoy 10% off your next purchase.",
+        "segment": "Loyal",
+        "persona_name": "Loyal",
+        "customer_count": 56,
+        "total_revenue": 1440814.0
+    }
+]
