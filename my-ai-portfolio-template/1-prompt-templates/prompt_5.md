@@ -43,27 +43,28 @@ Use the same prompts and requirements in all four tools.
 
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | Instruction-based | | | | |
-| ChatGPT | Role-based | | | | |
-| Gemini | Instruction-based | | | | |
-| Gemini | Role-based | | | | |
-| Claude | Instruction-based | | | | |
-| Claude | Role-based | | | | |
-| Copilot | Instruction-based | | | | |
-| Copilot | Role-based | | | | |
+| ChatGPT | Instruction-based |5 |5 |5 |5 |
+| ChatGPT | Role-based | 5|5 |5 |5 |
+| Gemini | Instruction-based | 5|5 |5 |5 |
+| Gemini | Role-based |5 | 2|5 |5 |
+| Claude | Instruction-based |5 |5 |5 |5 |
+| Claude | Role-based |5 |5 |5 |5 |
+| Copilot | Instruction-based |5 |3 |5 |5 |
+| Copilot | Role-based |5 | 5|5 |5 |
 
 ## 5. Failure Observed
 
-To be completed after testing both prompts.
+Some AI tools added extra explanations, repeated bullet points and unnecessary comments instead of providing only the requested five-point answer. Gemini and Copilot showed formatting inconsistencies in some responses. This affected the consistency of the output format.
 
 ## 6. Change Made
 
-Added a specific professional role to the original instruction-based prompt while keeping the task and requirements the same.
+Added a specific professional role, "Experienced Cloud Computing Instructor", to the original instruction-based prompt while keeping the task, audience, word limit, output format and other instructions the 
+same.This helped compare role-based and instruction-based prompting fairly.
 
 ## 7. Result After Change
-
-To be completed after comparing the responses.
+Both role-based and instruction-based prompts generated relevant and understandable explanations of cloud computing. ChatGPT and Claude performed consistently in both approaches. However, some Gemini and Copilot responses included additional content or formatting issues. Adding a role did not consistently improve the output format or overall quality.
 
 ## 8. Honest Conclusion
 
-To be completed based on the observed results.
+Role-based prompting gives the AI additional context about the role it should adopt, whereas instruction-based prompting directly explains what the AI should do. Both approaches produced useful results in this experiment. The comparison showed that assigning a role does not always guarantee better responses. Clear instructions, output requirements and audience details remain important for achieving consistent results.
+
