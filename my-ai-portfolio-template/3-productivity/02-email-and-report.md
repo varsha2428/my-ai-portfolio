@@ -1,26 +1,78 @@
 # 02: Email and Report Generation
 
-**Tool(s) used:** Gemini in Gmail or Docs / Claude / ChatGPT / Copilot (delete what you did not use)
+**Tool(s) used:** ChatGPT 
 **AI helped with:** 
 
 ## Part A: Same email in three tones
 
-**Situation:** (for example, requesting 2 days of leave next week)
-**Reader:** (manager, teacher, client)
+**Situation:** A student requests two days of leave next week.
+**Reader:** College teacher.
 
 ### Prompt used
 ```
-paste your prompt here
+Draft the same email in three different tones.
+
+Situation: A college student wants to request two days of leave next week.
+
+Reader: College teacher.
+
+Create:
+
+Formal version – polite and professional.
+
+Friendly version – warm and respectful.
+
+Short and direct version – brief and clear.
+
+Instructions:
+
+Keep the dates as placeholders.
+
+Make the leave request clear.
+
+Do not invent a reason for the leave.
+
+Do not add personal details or unsupported promises.
+
+Include an appropriate subject line
 ```
 
-### Version 1: formal
-(paste email)
+### Version 1: Formal
 
-### Version 2: friendly
-(paste email)
+**Subject: Request for Two Days' Leave**
 
-### Version 3: short and direct
-(paste email)
+Dear [Teacher's Name],
+
+I am writing to request leave for [date 1] and [date 2]. Please let me know if my request can be approved and how I can catch up on any lessons or assignments missed during this period.
+
+Thank you for your consideration.
+
+Sincerely,  
+[Your Name]
+
+### Version 2: Friendly
+
+**Subject: Leave Request**
+
+Hi [Teacher's Name],
+
+I wanted to ask if I could take leave on [date 1] and [date 2]. Please let me know if that would be possible and how I can catch up on anything I miss.
+
+Thank you!  
+[Your Name]
+
+### Version 3: Short and Direct
+
+**Subject: Two Days' Leave Request**
+
+Dear [Teacher's Name],
+
+May I take leave on [date 1] and [date 2]?
+
+Please let me know if this is approved.
+
+Thank you,  
+[Your Name]
 
 ### Comparison
 | Version | Length (words) | Tone fit (1-5) | Clear request? (1-5) | Anything invented? |
