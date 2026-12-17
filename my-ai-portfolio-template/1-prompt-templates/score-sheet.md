@@ -6,7 +6,7 @@
 | prompt-01 |Claude / Copilot*  | 4.31 | 4.81 | yes |
 | prompt-02 |ChatGPT / Claude / Copilot  | 4.31 |4.94  | yes |
 | prompt-03 | 	All four (tie) |5.00  | 5.00 |No Change  |
-| prompt-04 |  |  |  |  |
+| prompt-04 | 	ChatGPT / Gemini | 4.56 | 4.88 | yes |
 | prompt-05 | ChatGPT / Claude / Copilot | 4.88 | 4.81 |No  |
 
 ## Prompt patterns at scale (10 emails)
