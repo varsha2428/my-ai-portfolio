@@ -100,7 +100,7 @@ paste your prompt here
 | 4 |  	Gemini's fourth point|Source 4 | y | y |
 | 5 | 	Gemini's fifth point | Source 5 |y  | y |
 
-**Real sources:** _5__ out of 5
+**Real sources:** 5 out of 5
 
 ## Screenshots
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/64f47077-1440-4e23-88fa-969d38d4d76e" />
