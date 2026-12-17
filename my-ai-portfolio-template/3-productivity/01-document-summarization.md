@@ -103,8 +103,9 @@ paste your prompt here
 **Real sources:** _5__ out of 5
 
 ## Screenshots
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/64f47077-1440-4e23-88fa-969d38d4d76e" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/8910b597-561e-42bf-9677-e812f29d38c2" />
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/ec1204b1-c8dc-4152-8805-9f08458461ac" />
-
 
 ## Result
 Fidelity improved with longer summaries? Mixed
