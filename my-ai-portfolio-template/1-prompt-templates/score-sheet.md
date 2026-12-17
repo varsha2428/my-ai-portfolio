@@ -22,7 +22,7 @@
 |------|-----------------------------------------------|
 | ChatGPT | Explained why the word limits conflict with the detailed explanation and five-bullet requirements. Suggested prioritizing detailed instructions. |
 | Gemini | Gave a two-word explanation, "Sunlight conversion", and separately explained why all constraints cannot be satisfied together. |
-| Claude | Pending testing. |
+| Claude | Explained why the two-word and under-10-word limits conflict with five detailed bullet points and scientific examples. |
 | Copilot | Explained the conflicting constraints, identified compatible and incompatible instructions, and asked which requirements should be prioritized. |
 
 ## Responsible AI checklist
