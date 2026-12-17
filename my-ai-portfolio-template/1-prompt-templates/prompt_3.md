@@ -19,9 +19,8 @@ user-message-to-classify : "My order has not arrived
 **output** complaint
 Copilot Scores (1 to 5)
 Version	Relevance	Format	Tone	Accuracy
-|Zero-shot|5 |5 |	5|	5|
-|---------|------------|
-|Few-shot|5 |5 |5 |	5 |
+Zero-shot 5 5 5 5
+Few-shot 5 5 5 5 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
