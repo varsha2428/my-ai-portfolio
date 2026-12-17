@@ -27,21 +27,21 @@ The original version of the transformer architecture was proposed in the 2017 pa
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |   |   |
+| ChatGPT | before | 3 | 2 | 3 | 4 |
+| ChatGPT | after | 5 | 5 | 5  | 5  |
 | Gemini | before | 5 | 4 | 4 | 5  |
 | Gemini | after |  5 | 4  | 5   | 5 |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Claude | before | 4 | 4 | 4 | 5 |
+| Claude | after | 5 | 5 | 5 | 5 |
+| Copilot | before | 4 | 4 | 4 | 5 |
+| Copilot | after | 5 | 5 | 5 | 5 |
 
 ## Failure observed
-
-Before prompt engineering , the response is attending to the previous prompt templates in the current conversation
+Before prompt engineering, the AI response was influenced by previous prompt templates and instructions in the current conversation, resulting in inconsistent outputs.
 ## Change made
-
+Used a clear, self-contained prompt with explicit constraints, including word limit, bullet points, technical terminology, formal tone, and source-based accuracy.
 ## Result after change
-Improved / No change / Worse
-
+Improved
+The AI followed the latest instructions more accurately and generated a concise, structured summary with exactly three bullet points
 ## Honest conclusion
+Prompt engineering improved output consistency, relevance, and formatting. However, previous conversation context may still influence AI responses, so using a fresh chat can help obtain more controlled results.
