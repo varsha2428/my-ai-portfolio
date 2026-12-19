@@ -17,9 +17,10 @@
 ## SPREADSHEET 
 - [source/sales.csv](source/sales.csv): small dataset for the spreadsheet task
 - Screenshots of my work go in [screenshots/](screenshots/)
+- [clean_sales_dataset.csv](https://github.com/user-attachments/files/36582690/clean_sales_dataset.csv)
+
 - ## PRESENTATION SLIDE
 - <img width="1920" height="1020" alt="Screenshot 2026-12-19 113856" src="https://github.com/user-attachments/assets/4a97b648-58f5-4198-8c53-92f45ebbed25" />
-
 
   ## Rules I followed
   - [ ] I used only the sample files or public material, no personal or confidential data
