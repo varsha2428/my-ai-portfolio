@@ -18,7 +18,7 @@
 - Screenshots of my work go in [screenshots/](screenshots/)
 
   ## Rules I followed
-  - [ ] I used only the sample files or public material, no personal or confidential data
+  - [*] I used only the sample files or public material, no personal or confidential data
   - [ ] I checked AI output against the source before accepting it
   - [ ] I recorded where the AI was wrong, not only where it was right
 
