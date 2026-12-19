@@ -56,8 +56,10 @@ No unsupported causes were included in the trend summary.
 ## Spreadsheet Analysis
 [clean_sales_dataset.csv](https://github.com/user-attachments/files/36583030/clean_sales_dataset.csv)
 
-## Result
-All checked numbers matched? Yes / No
+## All checked numbers matched? Yes.
+
+Both manually verified regional totals matched the Google Sheets formula results.
 
 ## Honest conclusion
-(2 to 3 lines: how far I trust the AI's analysis and what I would double-check)
+
+AI helped me understand spreadsheet formulas and identify sales trends. I verified the regional totals manually before accepting the results. I learned that AI can support data analysis, but calculations and insights should always be checked against the original dataset.
