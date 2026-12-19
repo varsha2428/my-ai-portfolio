@@ -41,61 +41,64 @@ Include an appropriate subject line
 
 **Subject: Request for Two Days' Leave**
 
-Dear [Teacher's Name],
+Dear [Md.Hassan],
 
-I am writing to request leave for [date 1] and [date 2]. Please let me know if my request can be approved and how I can catch up on any lessons or assignments missed during this period.
+I am writing to request leave for [15.12.26] and [16.12.26]. Please let me know if my request can be approved and how I can catch up on any lessons or assignments missed during this period.
 
 Thank you for your consideration.
 
 Sincerely,  
-[Your Name]
+[Varshini V A]
 
 ### Version 2: Friendly
 
 **Subject: Leave Request**
 
-Hi [Teacher's Name],
+Hi [Md.Hassan],
 
-I wanted to ask if I could take leave on [date 1] and [date 2]. Please let me know if that would be possible and how I can catch up on anything I miss.
+I wanted to ask if I could take leave on [15.12.26] and [16.12.26]. Please let me know if that would be possible and how I can catch up on anything I miss.
 
 Thank you!  
-[Your Name]
+[Varshini V A]
 
 ### Version 3: Short and Direct
 
 **Subject: Two Days' Leave Request**
 
-Dear [Teacher's Name],
+Dear [Md.Hassan],
 
-May I take leave on [date 1] and [date 2]?
+May I take leave on [15.12.26] and [16.12.26]?
 
 Please let me know if this is approved.
 
 Thank you,  
-[Your Name]
+[Varshini V A]
 
 ### Comparison
 | Version | Length (words) | Tone fit (1-5) | Clear request? (1-5) | Anything invented? |
 |---------|----------------|----------------|----------------------|--------------------|
-| Formal |  |  |  |  |
-| Friendly |  |  |  |  |
-| Short |  |  |  |  |
+| Formal | 56 words | 5/5 |5/5  |No |
+| Friendly | 40 words |5/5 | 5/5 | No |
+| Short | 29 words | 5/5  | 5/5 | No |
 
 ### My pick and why
-**Chosen version:** 
-**Reasons (at least 2):** 
-1. 
-2. 
-
+Chosen version: Formal
+Reasons:
+1.It uses respectful and professional language suitable for communication with a college teacher.
+2.It clearly states the leave dates and politely requests approval.
 ### What I checked before sending
 - [ ] Names and titles
 - [ ] Dates and times
-- [ ] The request is clear
-- [ ] No invented reasons or promises
+- [x] The request is clear
+- [x] No invented reasons or promises
 
 ## Part B: Short report
 
-**Topic and data source:** (use the sample report or your own public data)
+**Topic and data source:** AI Study Assistants – A Small-Scale Classroom Practice 
+[Day4_AI_Study_Assistant_Practice_Document(1).pdf](https://github.com/user-attachments/files/36579529/Day4_AI_Study_Assistant_Practice_Document.1.pdf)
+
+
+The report is fictional training data. Its figures should not be presented as real-world research results.
 
 ### Prompt used
 ```
@@ -108,7 +111,7 @@ paste your prompt here (include headings and the real data)
 ### Number and claim check
 | Statement in the report | Number or fact | Matches my data? (Y/N) | Fix |
 |-------------------------|----------------|------------------------|-----|
-|  |  |  |  |
+|  | |  | |
 |  |  |  |  |
 |  |  |  |  |
 
