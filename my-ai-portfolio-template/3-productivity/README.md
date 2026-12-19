@@ -1,5 +1,3 @@
-[clean_sales_dataset.csv](https://github.com/user-attachments/files/36582476/clean_sales_dataset.csv)# AI for Productivity
-
 **Name:** Varshini V A
 **Date:** 18-12-26
 **Tools used:** NotebookLM / Gemini / Google Docs / Google Slides / Google Sheets / Claude 
@@ -42,7 +40,7 @@
 set.csv…]()
 
 - Screenshots of my work go in [screenshots/](screenshots/)
-- ## PRESENTATIONS
+- ## PRESENTATION SLIDE
 - <img width="1920" height="1020" alt="Screenshot 2026-12-19 113856" src="https://github.com/user-attachments/assets/4a97b648-58f5-4198-8c53-92f45ebbed25" />
 
 
