@@ -41,38 +41,38 @@ Include an appropriate subject line
 
 **Subject: Request for Two Days' Leave**
 
-Dear [Md.Hassan],
+Dear Md.Hassan,
 
 I am writing to request leave for [15.12.26] and [16.12.26]. Please let me know if my request can be approved and how I can catch up on any lessons or assignments missed during this period.
 
 Thank you for your consideration.
 
 Sincerely,  
-[Varshini V A]
+Varshini V A
 
 ### Version 2: Friendly
 
 **Subject: Leave Request**
 
-Hi [Md.Hassan],
+Hi Md.Hassan,
 
 I wanted to ask if I could take leave on [15.12.26] and [16.12.26]. Please let me know if that would be possible and how I can catch up on anything I miss.
 
 Thank you!  
-[Varshini V A]
+Varshini V A
 
 ### Version 3: Short and Direct
 
 **Subject: Two Days' Leave Request**
 
-Dear [Md.Hassan],
+Dear Md.Hassan,
 
 May I take leave on [15.12.26] and [16.12.26]?
 
 Please let me know if this is approved.
 
 Thank you,  
-[Varshini V A]
+Varshini V A
 
 ### Comparison
 | Version | Length (words) | Tone fit (1-5) | Clear request? (1-5) | Anything invented? |
