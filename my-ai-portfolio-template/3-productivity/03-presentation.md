@@ -57,6 +57,8 @@ presentation-outline.png
 
 presentation-slide-example.png
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/64b56dde-b91e-48d7-95af-498f007d48e5" />
+## Presentation
+[AI_Study_Assistants_7_Slide_Presentation.pptx](https://github.com/user-attachments/files/36581525/AI_Study_Assistants_7_Slide_Presentation.pptx)
 
 ### Result
 ## Outline usable after corrections? Yes
