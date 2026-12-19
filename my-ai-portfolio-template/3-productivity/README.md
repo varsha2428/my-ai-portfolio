@@ -1,6 +1,6 @@
-**Name:** Varshini V A
-**Date:** 18-12-26
-**Tools used:** NotebookLM / Gemini / Google Docs / Google Slides / Google Sheets / Claude 
+## **Name:** Varshini V A
+## **Date:** 18-12-26
+## **Tools used:** NotebookLM / Gemini / Google Docs / Google Slides / Google Sheets / Claude 
 
 ## What this folder shows
 | File | Task | Check I performed |
@@ -12,11 +12,8 @@
 
 ## Source files
 ## DOCUMENT
-- [source/sample-report.md](source/sample-report.md): fictional report used for summary and slides
 - [Day4_AI_Study_Assistant_Practice_Document.1.pdf](https://github.com/user-attachments/files/36582474/Day4_AI_Study_Assistant_Practice_Document.1.pdf)
 ## SPREADSHEET 
-- [source/sales.csv](source/sales.csv): small dataset for the spreadsheet task
-- Screenshots of my work go in [screenshots/](screenshots/)
 - [clean_sales_dataset.csv](https://github.com/user-attachments/files/36582690/clean_sales_dataset.csv)
 
 - ## PRESENTATION SLIDE
@@ -27,5 +24,5 @@
   - [ ] I checked AI output against the source before accepting it
   - [ ] I recorded where the AI was wrong, not only where it was right
 
-## My overall reflection (3 to 4 lines)
+## My overall reflection 
 This activity helped me understand how AI tools can improve productivity in summarization, email writing, presentations and spreadsheet analysis. I learned to write effective prompts and use AI-generated formulas. I also understood that AI outputs can contain mistakes and must be verified. Overall, I learned to use AI as an assistant while maintaining independent judgment
