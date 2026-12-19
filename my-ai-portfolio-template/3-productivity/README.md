@@ -1,8 +1,8 @@
 # AI for Productivity
 
-**Name:** 
-**Date:** 
-**Tools used:** NotebookLM / Gemini / Google Docs / Google Slides / Google Sheets / Claude (tick what you used)
+**Name:** Varshini V A
+**Date:** 18-12-26
+**Tools used:** NotebookLM / Gemini / Google Docs / Google Slides / Google Sheets / Claude 
 
 ## What this folder shows
 | File | Task | Check I performed |
@@ -17,9 +17,9 @@
 - [source/sales.csv](source/sales.csv): small dataset for the spreadsheet task
 - Screenshots of my work go in [screenshots/](screenshots/)
 
-## Rules I followed
-- [ ] I used only the sample files or public material, no personal or confidential data
-- [ ] I checked AI output against the source before accepting it
-- [ ] I recorded where the AI was wrong, not only where it was right
+  ## Rules I followed
+  - [ ] I used only the sample files or public material, no personal or confidential data
+  - [ ] I checked AI output against the source before accepting it
+  - [ ] I recorded where the AI was wrong, not only where it was right
 
 ## My overall reflection (3 to 4 lines)
